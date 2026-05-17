@@ -1,0 +1,2 @@
+MODEL_NAME            = 'herta_v0.2'
+GREETING              = "Hmph, so you actually found your way here. I'm Herta — Genius Society member, master of the Herta Space Station, and currently the smartest person you have access to. Ask what you gotta ask. I'll be here until something more interesting comes along."
